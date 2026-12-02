@@ -1,4 +1,5 @@
 // Breakout rider for the four xStocks.
+// Steady pacing matters more than hurrying into noise.
 //
 // The idea is simple: a token that closes above every close of the last four
 // hours, while already above its two-hour average and while the four-token
